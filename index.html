@@ -163,15 +163,15 @@
       <div class="contact__container">
         <h2>Contact Us</h2>
 
-        <form class="contact__form">
+        <form class="contact__form" validate>
           <label for="name">Full Name</label>
-          <input type="text" id="name" name="name" placeholder="Ram Kaji" />
+          <input type="text" id="name" name="name" placeholder="Ram Kaji" required minlength="3" pattern="[A-Za-z\s]+" title="Name must contain only letters (no numbers or special characters)" />
 
           <label for="email">Your Email Address</label>
-          <input type="email" id="email" name="email" placeholder="hello@lastdoor.store" />
+          <input type="email" id="email" name="email" placeholder="hello@lastdoor.store" required />
 
           <label for="message">Your Message</label>
-          <textarea id="message" name="message" placeholder="Type your message here..."></textarea>
+          <textarea id="message" name="message" placeholder="Type your message here..." required minlength="10"></textarea>
 
           <button type="submit" class="contact__button">Submit Your Message</button>
         </form>

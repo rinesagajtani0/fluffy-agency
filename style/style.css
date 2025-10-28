@@ -434,18 +434,44 @@ body {
 
 .contact__form input,
 .contact__form textarea {
+ width: 100%;
   background: transparent;
   border: none;
-  border-bottom: 1px solid #5a708d;
+  border-bottom: 2px solid #5a708d;
   padding: 10px 0;
   margin-bottom: 25px;
   color: #fff;
   font-size: 15px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  resize: none;
+  font-family: "Poppins", sans-serif;
 }
 
 .contact__form input::placeholder,
 .contact__form textarea::placeholder {
   color: #a8b7c8;
+}
+
+.contact__form input:hover,
+.contact__form textarea:hover{
+  border-bottom-color: #ff7446;
+}
+
+.contact__form input:focus,
+.contact__form textarea:focus{
+  border-bottom-color: #ff7446;
+    outline: none;
+  box-shadow: 0 2px 8px rgba(255, 116, 70, 0.4);
+}
+
+.contact__form input:valid,
+.contact__form textarea:valid{
+  border-bottom-color: #00d47e;
+}  
+
+.contact__form input:invalid,
+.contact__form textarea:invalid {
+  border-bottom-color: #ff4b4b;
 }
 
 .contact__button {
@@ -456,10 +482,12 @@ body {
   border-radius: 3px;
   font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .contact__button:hover {
   background-color: #e56338;
+  transform: translateY(-3px);
 }
 
 .footer {
